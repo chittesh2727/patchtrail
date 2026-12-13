@@ -1,0 +1,14 @@
+{
+  "name": "patchtrail",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PatchTrail - AI-Powered Code Change Impact Analysis Platform",
+  "scripts": {
+    "dev": "concurrently -n \"API,WEB\" -c \"violet,cyan\" \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test": "npm --prefix backend test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
